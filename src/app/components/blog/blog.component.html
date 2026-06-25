@@ -4,26 +4,26 @@
 
         <div>
             <label for="titulo">Titulo</label>
-            <input type="text" id="titulo">
+            <input type="text" id="titulo" [(ngModel)]="nuevaNoticia.titulo">
         </div>
 
         <div>
             <label for="imagen">Imágen</label>
-            <input type="text" id="imagen">
+            <input type="text" id="imagen" [(ngModel)]="nuevaNoticia.imagen">
         </div>
 
         <div>
             <label for="texto">Texto</label>
-            <textarea id="texto"></textarea>
+            <textarea id="texto" [(ngModel)]="nuevaNoticia.texto"></textarea>
         </div>
 
         <div>
             <label for="fecha">Fecha de publicación</label>
-            <input type="date" id="fecha">
+            <input type="date" id="fecha" [(ngModel)]="nuevaNoticia.fecha">
         </div>
 
         <div>
-            <button>Guardar Noticia</button>
+            <button (click)="getDataNew()">Guardar Noticia</button>
         </div>
 
         <!--  final formulario -->
