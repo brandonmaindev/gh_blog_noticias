@@ -34,17 +34,22 @@
 
         <div class="noticias">
 
-            <article>
-                <figure>
-                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="noticia">
-                </figure>
-                <h3>Titulo noticia</h3>
-                <p>Texto de la noticia</p>
-                <div>
-                    <p>Autor:</p>
-                    <p>Fecha:</p>
-                </div>
-            </article>
+
+
+            @for (noticia of misNoticias(); track $index) {
+
+                <article>
+                    <figure>
+                        <img [src]="noticia.imagen" [alt]="noticia.titulo">
+                    </figure>
+                    <h3>{{noticia.titulo}}</h3>
+                    <p [innerHTML]="noticia.texto"></p>
+                    <span>Fecha: {{noticia.fecha | date: "d/MM/y"}}</span>
+             
+                </article>
+
+
+            }
 
 
 
